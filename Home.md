@@ -1,1 +1,1 @@
-Welcome to the marabou wiki!
+travis CI: http://travis-ci.org/#!/hennr/marabou
